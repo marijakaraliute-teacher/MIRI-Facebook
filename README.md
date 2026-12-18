@@ -304,3 +304,21 @@ Maybe that means that our psychiatrists are going to have more work because that
 All of us.
 Thanks to Meta & MIRI.
 © Marija Karaliūtė • CC BY-NC-ND 4.0
+
+
+
+I just wanted to say that Swedbank didn't just block my bank account and mobile banking -- that phone number belonged to BOTH of us, from 2022 till 2024. 
+My mom and I were using the same phone number, when Swedbank confiscated all my Lithuanian citizens and other human rights, without any explanation. 
+
+Our phone number is now just mine:
++37060458343
+
+My mom's doctors were using this number, too. 
+They've violated rights for both of us, but because we're poor, in Lithuania nobody protects us. 
+That's why this MIRI Portable Banking System was even born, in the first place. 
+I invented it from this vulnerable place, where people like me can be ignored for years, on purpose, and not just by the governments - by everyone!
+Everyone has been silent all these years, with their own power, money, influence and talents. 
+They just chose to sacrifice me!
+That's ressentiment - systematic persecution based on envy and greed.
+
+
